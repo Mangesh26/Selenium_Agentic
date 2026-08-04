@@ -1,0 +1,23 @@
+# Maven build output
+/target/
+*/target/
+
+# IDE files
+/.idea/
+/.vscode/
+*.iml
+
+# Logs
+/logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Selenium/WebDriver artifacts
+/.chrome-profile/
+/driver/
+
+# Cucumber reports
+/target/cucumber-report.html
