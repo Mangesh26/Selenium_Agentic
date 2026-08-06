@@ -47,6 +47,7 @@ public class LoginSteps {
     public void theUserClicksTheLoginButton() {
         TestLogger.info("Clicking login button");
         loginPage.clickLogin();
+        
     }
 
     @Then("the user should be on the home page")
